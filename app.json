@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "eAttendanceApp",
+    "slug": "eAttendanceApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "eattendanceapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "entryPoint": "App2.js",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.eAttendanceApp"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "expo",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4df1a90f-7245-4098-b886-d2eae0599c3c"
+      }
+    },
+    "plugins": [
+      "expo-web-browser"
+    ]
+  }
+}
